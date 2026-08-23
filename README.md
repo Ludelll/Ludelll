@@ -1,35 +1,25 @@
 ## Lucas Delmirio
 
-I build web apps that have to survive real users, and small tools that scratch my own itch.  
-Information Systems @ [Inteli](https://www.inteli.edu.br/) · developer at Inteli Júnior · São Paulo, Brazil.
+Information Systems at [Inteli](https://www.inteli.edu.br/), São Paulo. Developer at Inteli Júnior.
 
-### On the board right now
+Most of my week goes into a repository I don't own. The profile below is the smaller half.
 
-**[high-classShop](https://github.com/InteliJR/high-classShop)** — Inteli Júnior
+### What I work on
 
-A brokerage platform for high-end goods. NestJS + Prisma on the back, React + Tailwind + Zustand on the front, S3 and SES for files and mail. Recent PRs of mine: splitting a monolithic contract form into two steps, letting an office manager open a case on behalf of a company client, and a JWT bug where the secrets were read before `.env` had loaded — the kind that only shows itself in production.
+**[high-classShop](https://github.com/InteliJR/high-classShop)** — NestJS, Prisma, React, AWS
 
-**[ChessMate](https://github.com/Ludelll/ChessMate)**
+A brokerage platform for high-end goods, built at Inteli Júnior for a real client. Fourteen PRs in so far. The one I'd bring to an interview: JWT secrets were being read before `.env` had finished loading, so authentication passed every check locally and fell over on deploy. Also split a contract form that had grown into one unusable page into two steps.
 
-Pulls your latest game off the Chess.com API, runs Stockfish over every move and draws the evaluation curve. The graph clamps at ±10 pawns on purpose: without that, one mate flattens the entire game into a straight line and you learn nothing from your own blunders.
+**[ChessMate](https://github.com/Ludelll/ChessMate)** — Python, Stockfish, Streamlit
 
-**[TaskDay](https://github.com/Ludelll/TaskDay_Hackathon)**
+Takes your last Chess.com game, runs the engine over every move and shows you where you actually lost it. The advantage graph is clamped to ±10 pawns on purpose: a forced mate scores in the thousands, and without the clamp that single spike flattens the rest of the game into a straight line — which is the part you needed to read.
 
-A gamified task breaker with AI, built in a single day during a hackathon — which is about as visible in the code as it sounds.
+**[TaskDay](https://github.com/Ludelll/TaskDay_Hackathon)** — JavaScript, Gemini · built in 24h
 
-### Evaluation of the position
+You type something you've been putting off and Gemini breaks it into steps, sized by how heavy the task actually is: a chore gets three physical steps, "learn to program" gets a five-minute video. Each step is priced in coins, and the coins buy accessories for a pet that sits next to your list. The prompt is written for people with ADHD, which is the entire reason the steps are that small.
 
-**Playing well:** dropping into a codebase someone else wrote and shipping into it without knocking pieces over.  
-**Still hanging pieces:** writing tests after the fact instead of before, and calling a side project finished.  
-**Opening prep:** an internship abroad, eventually. Early in the game for that, so I'm developing quietly.
+### Where I am
 
-### Notation
-
-```
-2024.01   first push
-2026.02   four Phaser games in one week, one with a full achievement system
-2026.03   churrasco calculator; 24h hackathon
-2026.08   ChessMate
-```
-
-Brazilian, and it shows in my commit messages.
+**Comfortable:** dropping into a codebase I didn't write and shipping into it without knocking over the parts I don't understand yet.  
+**Working on it:** writing tests before the code instead of after, and finishing side projects instead of starting new ones.  
+**Long game:** an internship abroad.
