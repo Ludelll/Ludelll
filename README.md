@@ -1,5 +1,5 @@
 <a href="https://lucas-delmirio-cyber.vercel.app/">
-  <img src="assets/ld-os.png" alt="LD//OS, o portfólio do Lucas Delmirio: uma área de trabalho azul com a janela lucas_delmirio.exe" width="100%">
+  <img src="assets/ld-os.webp" alt="LD//OS, o portfólio do Lucas Delmirio: a tela de boot, o nome aparecendo letra a letra e a área de trabalho azul com a estrela de cromo girando" width="100%">
 </a>
 
 <p align="center">
